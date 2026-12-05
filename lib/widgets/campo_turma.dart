@@ -56,6 +56,7 @@ class _CampoTurmaState extends State<CampoTurma> {
           onChanged: widget.onChanged,
           erro: widget.erro,
           icone: Icons.groups_outlined,
+          dica: 'Selecione a turma',
         );
       },
     );

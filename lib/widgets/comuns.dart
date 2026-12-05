@@ -293,6 +293,10 @@ class SeletorDia extends StatelessWidget {
 }
 
 /// Campo de seleção (DropDown) com rótulo e mensagem de erro.
+///
+/// O rótulo fica sempre no alto da caixa e a dica ("Selecione a turma")
+/// aparece dentro dela. Antes, com o campo vazio, o rótulo descia para o
+/// meio da caixa e ficava por cima da dica, e o texto não dava para ler.
 class CampoSelecao extends StatelessWidget {
   final String rotulo;
   final String? valor;
@@ -300,6 +304,7 @@ class CampoSelecao extends StatelessWidget {
   final ValueChanged<String?>? onChanged;
   final String? erro;
   final IconData? icone;
+  final String dica;
   const CampoSelecao({
     super.key,
     required this.rotulo,
@@ -308,6 +313,7 @@ class CampoSelecao extends StatelessWidget {
     required this.onChanged,
     this.erro,
     this.icone,
+    this.dica = 'Selecione',
   });
 
   @override
@@ -318,17 +324,25 @@ class CampoSelecao extends StatelessWidget {
         labelText: rotulo,
         errorText: erro,
         prefixIcon: icone == null ? null : Icon(icone),
+        floatingLabelBehavior: FloatingLabelBehavior.always,
         contentPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 4),
       ),
-      isEmpty: v == null,
       child: DropdownButtonHideUnderline(
         child: DropdownButton<String>(
           value: v,
           isExpanded: true,
-          hint: const Text('Selecione'),
+          hint: Text(
+            dica,
+            overflow: TextOverflow.ellipsis,
+            style: const TextStyle(color: Cores.textoSecundario, fontSize: 16),
+          ),
+          style: const TextStyle(color: Cores.texto, fontSize: 16),
           items: [
             for (final o in opcoes)
-              DropdownMenuItem<String>(value: o, child: Text(o)),
+              DropdownMenuItem<String>(
+                value: o,
+                child: Text(o, overflow: TextOverflow.ellipsis),
+              ),
           ],
           onChanged: onChanged,
         ),

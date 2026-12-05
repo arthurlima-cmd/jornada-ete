@@ -48,6 +48,13 @@ jobs:
       - name: Rodar os testes
         run: flutter test
 
+      - name: Prévia em imagem (só no teste)
+        run: |
+          export PREVIA=1
+          export FONTES_MATERIAL="$(dirname "$(which flutter)")/cache/artifacts/material_fonts"
+          flutter test test/previa_test.dart || true
+          ls previa || true
+
       - name: Compilar APK
         run: flutter build apk --release --build-name 1.0.${{ github.run_number }}-teste
 
@@ -70,4 +77,6 @@ jobs:
           body: |
             Versão de TESTE, gerada a partir do branch ${{ github.ref_name }}.
             Rascunho: só quem administra o repositório vê. Não é a versão oficial.
-          files: jornada-eteadc-teste.apk
+          files: |
+            jornada-eteadc-teste.apk
+            previa/*.png
