@@ -319,6 +319,8 @@ class CampoSelecao extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final v = (valor != null && opcoes.contains(valor)) ? valor : null;
+    // Parte do estilo do tema, para manter a mesma fonte do resto do app.
+    final base = Theme.of(context).textTheme.bodyLarge ?? const TextStyle(fontSize: 16);
     return InputDecorator(
       decoration: InputDecoration(
         labelText: rotulo,
@@ -334,9 +336,9 @@ class CampoSelecao extends StatelessWidget {
           hint: Text(
             dica,
             overflow: TextOverflow.ellipsis,
-            style: const TextStyle(color: Cores.textoSecundario, fontSize: 16),
+            style: base.copyWith(color: Cores.textoSecundario),
           ),
-          style: const TextStyle(color: Cores.texto, fontSize: 16),
+          style: base.copyWith(color: Cores.texto),
           items: [
             for (final o in opcoes)
               DropdownMenuItem<String>(
