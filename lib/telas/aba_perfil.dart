@@ -2,10 +2,12 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 
 import '../constantes.dart';
+import '../dados/aniversarios.dart';
 import '../dados/modelos.dart';
 import '../servicos/notificacoes.dart';
 import '../tema.dart';
 import '../widgets/comuns.dart';
+import 'aniversariantes.dart';
 import 'cadastro_horarios.dart';
 import 'cadastro_provas.dart';
 import 'contatos.dart';
@@ -88,6 +90,12 @@ class AbaPerfil extends StatelessWidget {
                 rotulo: 'Turma',
                 valor: u.turma.isEmpty ? 'Não informada' : u.turma,
               ),
+            if (u.ehProfessor)
+              _Linha(
+                icone: Icons.cake_outlined,
+                rotulo: 'Aniversário',
+                valor: DiaMes.ler(u.aniversario)?.porExtenso ?? 'Não informado',
+              ),
             _Linha(
               icone: Icons.badge_outlined,
               rotulo: 'Matrícula',
@@ -121,6 +129,11 @@ class AbaPerfil extends StatelessWidget {
                 icone: Icons.groups_outlined,
                 texto: 'Turmas',
                 onTap: () => abrir(const TurmasTela()),
+              ),
+              _Opcao(
+                icone: Icons.cake_outlined,
+                texto: 'Aniversariantes',
+                onTap: () => abrir(AniversariantesTela(professor: u)),
               ),
             ],
             _Opcao(

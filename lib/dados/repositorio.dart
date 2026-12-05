@@ -55,14 +55,26 @@ class Repo {
     required String nome,
     required String matricula,
     String? turma,
+    String? aniversario,
   }) {
     final dados = <String, dynamic>{
       'display_name': nome,
       'matricula': matricula,
     };
     if (turma != null) dados['turma'] = turma;
+    // aniversario: null = não mexe; '' = apaga; "MM-DD" = grava.
+    if (aniversario != null) {
+      dados['aniversario'] = aniversario.isEmpty ? FieldValue.delete() : aniversario;
+    }
     return _col('usuarios').doc(uid).update(dados);
   }
+
+  /// Professores cadastrados (para a lista de aniversariantes).
+  /// As regras do Firestore já deixam professores lerem os perfis.
+  static Stream<List<Usuario>> professores() => _col('usuarios')
+      .where('tipo', isEqualTo: 'professor')
+      .snapshots()
+      .map((q) => q.docs.map(Usuario.doDoc).toList());
 
   /// Apaga o perfil do usuário (a conta de login é apagada em seguida).
   static Future<void> excluirPerfil(String uid) =>

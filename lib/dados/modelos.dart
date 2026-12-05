@@ -16,6 +16,10 @@ class Usuario {
   final String matricula;
   final bool solicitouProfessor;
 
+  /// Aniversário no formato "MM-DD" (sem o ano), ou vazio se não informado.
+  /// Só professores preenchem; só professores veem.
+  final String aniversario;
+
   const Usuario({
     required this.uid,
     required this.nome,
@@ -24,6 +28,7 @@ class Usuario {
     required this.turma,
     required this.matricula,
     required this.solicitouProfessor,
+    this.aniversario = '',
   });
 
   bool get ehProfessor => tipo == 'professor';
@@ -54,6 +59,7 @@ class Usuario {
       turma: turmasRenomeadas[_txt(m['turma'])] ?? _txt(m['turma']),
       matricula: _txt(m['matricula']),
       solicitouProfessor: m['solicitou_professor'] == true,
+      aniversario: _txt(m['aniversario']),
     );
   }
 }

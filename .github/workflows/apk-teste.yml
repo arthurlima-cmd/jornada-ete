@@ -1,0 +1,73 @@
+name: APK de teste (não publicado)
+
+# Versões de teste: rodam nos branches "teste/..." e viram um RASCUNHO de release,
+# visível só para quem administra o repositório. Nada vai para os usuários.
+on:
+  push:
+    branches: ['teste/**']
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v4
+
+      - name: Instalar Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Instalar Flutter (stable)
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Criar a pasta android/
+        run: flutter create --platforms=android --org br.edu.eteadc --project-name jornada_ete .
+
+      - name: Configurar Firebase
+        id: firebase
+        run: python3 tool/gerar_firebase_options.py br.edu.eteadc.jornadaete
+
+      - name: Ajustar Android (pacote, minSdk, permissões)
+        run: python3 tool/ajustar_android.py "${{ steps.firebase.outputs.package }}"
+
+      - name: Baixar dependências
+        run: flutter pub get
+
+      - name: Verificar o código
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings
+
+      - name: Rodar os testes
+        run: flutter test
+
+      - name: Compilar APK
+        run: flutter build apk --release --build-name 1.0.${{ github.run_number }}-teste
+
+      - name: Renomear APK
+        run: cp build/app/outputs/flutter-apk/app-release.apk jornada-eteadc-teste.apk
+
+      - name: Guardar APK (artefato)
+        uses: actions/upload-artifact@v4
+        with:
+          name: jornada-ete-apk-teste
+          path: jornada-eteadc-teste.apk
+          retention-days: 7
+
+      - name: Guardar como rascunho de release (só administradores veem)
+        uses: softprops/action-gh-release@v2
+        with:
+          draft: true
+          tag_name: teste-${{ github.run_number }}
+          name: TESTE ${{ github.ref_name }} (${{ github.run_number }}) – não publicar
+          body: |
+            Versão de TESTE, gerada a partir do branch ${{ github.ref_name }}.
+            Rascunho: só quem administra o repositório vê. Não é a versão oficial.
+          files: jornada-eteadc-teste.apk
