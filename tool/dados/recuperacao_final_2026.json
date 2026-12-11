@@ -1,0 +1,1219 @@
+{
+ "lote": "recuperacao-final-2026-integrado",
+ "titulo": "Recuperação Final 2026 – Integrado",
+ "fonte": "CALENDÁRIO_AVALIAÇÕES_INTEGRADO_RECUPERAÇÃO_FINAL.docx",
+ "provas": [
+  {
+   "turma": "1º TDG A",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Arte"
+  },
+  {
+   "turma": "1º TDG A",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Filosofia"
+  },
+  {
+   "turma": "1º TDG A",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Química"
+  },
+  {
+   "turma": "1º TDG A",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Português"
+  },
+  {
+   "turma": "1º TDG A",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "História"
+  },
+  {
+   "turma": "1º TDG A",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Sociologia"
+  },
+  {
+   "turma": "1º TDG A",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Geografia"
+  },
+  {
+   "turma": "1º TDG A",
+   "data": "2026-12-16",
+   "horario": "10h às 11h30",
+   "disciplina": "Matemática"
+  },
+  {
+   "turma": "1º TDG A",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Inglês"
+  },
+  {
+   "turma": "1º TDG A",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Educação Física"
+  },
+  {
+   "turma": "1º TDG A",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Física"
+  },
+  {
+   "turma": "1º TDG A",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Biologia"
+  },
+  {
+   "turma": "1º TDG A",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Computação Gráfica"
+  },
+  {
+   "turma": "1º TDG A",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Letramento Digital"
+  },
+  {
+   "turma": "1º TDG A",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "História do Design"
+  },
+  {
+   "turma": "1º TDG A",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Planejamento Visual"
+  },
+  {
+   "turma": "1º TDG B",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Arte"
+  },
+  {
+   "turma": "1º TDG B",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Filosofia"
+  },
+  {
+   "turma": "1º TDG B",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Química"
+  },
+  {
+   "turma": "1º TDG B",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Português"
+  },
+  {
+   "turma": "1º TDG B",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "História"
+  },
+  {
+   "turma": "1º TDG B",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Sociologia"
+  },
+  {
+   "turma": "1º TDG B",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Geografia"
+  },
+  {
+   "turma": "1º TDG B",
+   "data": "2026-12-16",
+   "horario": "10h às 11h30",
+   "disciplina": "Matemática"
+  },
+  {
+   "turma": "1º TDG B",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Inglês"
+  },
+  {
+   "turma": "1º TDG B",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Educação Física"
+  },
+  {
+   "turma": "1º TDG B",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Física"
+  },
+  {
+   "turma": "1º TDG B",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Biologia"
+  },
+  {
+   "turma": "1º TDG B",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Computação Gráfica"
+  },
+  {
+   "turma": "1º TDG B",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Letramento Digital"
+  },
+  {
+   "turma": "1º TDG B",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "História do Design"
+  },
+  {
+   "turma": "1º TDG B",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Planejamento Visual"
+  },
+  {
+   "turma": "1º TDG C",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Arte"
+  },
+  {
+   "turma": "1º TDG C",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Filosofia"
+  },
+  {
+   "turma": "1º TDG C",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Química"
+  },
+  {
+   "turma": "1º TDG C",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Português"
+  },
+  {
+   "turma": "1º TDG C",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "História"
+  },
+  {
+   "turma": "1º TDG C",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Sociologia"
+  },
+  {
+   "turma": "1º TDG C",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Geografia"
+  },
+  {
+   "turma": "1º TDG C",
+   "data": "2026-12-16",
+   "horario": "10h às 11h30",
+   "disciplina": "Matemática"
+  },
+  {
+   "turma": "1º TDG C",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Inglês"
+  },
+  {
+   "turma": "1º TDG C",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Educação Física"
+  },
+  {
+   "turma": "1º TDG C",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Física"
+  },
+  {
+   "turma": "1º TDG C",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Biologia"
+  },
+  {
+   "turma": "1º TDG C",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Computação Gráfica"
+  },
+  {
+   "turma": "1º TDG C",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Letramento Digital"
+  },
+  {
+   "turma": "1º TDG C",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "História do Design"
+  },
+  {
+   "turma": "1º TDG C",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Planejamento Visual"
+  },
+  {
+   "turma": "1º TND A",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Arte"
+  },
+  {
+   "turma": "1º TND A",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Filosofia"
+  },
+  {
+   "turma": "1º TND A",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Química"
+  },
+  {
+   "turma": "1º TND A",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Português"
+  },
+  {
+   "turma": "1º TND A",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "História"
+  },
+  {
+   "turma": "1º TND A",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Sociologia"
+  },
+  {
+   "turma": "1º TND A",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Geografia"
+  },
+  {
+   "turma": "1º TND A",
+   "data": "2026-12-16",
+   "horario": "10h às 11h30",
+   "disciplina": "Matemática"
+  },
+  {
+   "turma": "1º TND A",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Inglês"
+  },
+  {
+   "turma": "1º TND A",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Educação Física"
+  },
+  {
+   "turma": "1º TND A",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Física"
+  },
+  {
+   "turma": "1º TND A",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Biologia"
+  },
+  {
+   "turma": "1º TND A",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Anatomia e Fisiologia"
+  },
+  {
+   "turma": "1º TND A",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Nutrição Humana"
+  },
+  {
+   "turma": "1º TND A",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Ética e Legislação"
+  },
+  {
+   "turma": "1º TND A",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Boas Práticas e Microbiologia"
+  },
+  {
+   "turma": "1º TND A",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Nutrição e Saúde Pública"
+  },
+  {
+   "turma": "1º TND B",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Arte"
+  },
+  {
+   "turma": "1º TND B",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Filosofia"
+  },
+  {
+   "turma": "1º TND B",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Química"
+  },
+  {
+   "turma": "1º TND B",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Português"
+  },
+  {
+   "turma": "1º TND B",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "História"
+  },
+  {
+   "turma": "1º TND B",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Sociologia"
+  },
+  {
+   "turma": "1º TND B",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Geografia"
+  },
+  {
+   "turma": "1º TND B",
+   "data": "2026-12-16",
+   "horario": "10h às 11h30",
+   "disciplina": "Matemática"
+  },
+  {
+   "turma": "1º TND B",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Inglês"
+  },
+  {
+   "turma": "1º TND B",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Educação Física"
+  },
+  {
+   "turma": "1º TND B",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Física"
+  },
+  {
+   "turma": "1º TND B",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Biologia"
+  },
+  {
+   "turma": "1º TND B",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Anatomia e Fisiologia"
+  },
+  {
+   "turma": "1º TND B",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Nutrição Humana"
+  },
+  {
+   "turma": "1º TND B",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Ética e Legislação"
+  },
+  {
+   "turma": "1º TND B",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Boas Práticas e Microbiologia"
+  },
+  {
+   "turma": "1º TND B",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Nutrição e Saúde Pública"
+  },
+  {
+   "turma": "2º TDG A",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Arte"
+  },
+  {
+   "turma": "2º TDG A",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Filosofia"
+  },
+  {
+   "turma": "2º TDG A",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Química"
+  },
+  {
+   "turma": "2º TDG A",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Português"
+  },
+  {
+   "turma": "2º TDG A",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "História"
+  },
+  {
+   "turma": "2º TDG A",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Sociologia"
+  },
+  {
+   "turma": "2º TDG A",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Geografia"
+  },
+  {
+   "turma": "2º TDG A",
+   "data": "2026-12-16",
+   "horario": "10h às 11h30",
+   "disciplina": "Matemática"
+  },
+  {
+   "turma": "2º TDG A",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Inglês"
+  },
+  {
+   "turma": "2º TDG A",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Educação Física"
+  },
+  {
+   "turma": "2º TDG A",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Física"
+  },
+  {
+   "turma": "2º TDG A",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Biologia"
+  },
+  {
+   "turma": "2º TDG A",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Mídias Digitais"
+  },
+  {
+   "turma": "2º TDG A",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Design de Superfície e Embalagem"
+  },
+  {
+   "turma": "2º TDG A",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Expressão Gráfica"
+  },
+  {
+   "turma": "2º TDG A",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Publicações Editoriais"
+  },
+  {
+   "turma": "2º TDG B",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Arte"
+  },
+  {
+   "turma": "2º TDG B",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Filosofia"
+  },
+  {
+   "turma": "2º TDG B",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Química"
+  },
+  {
+   "turma": "2º TDG B",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Português"
+  },
+  {
+   "turma": "2º TDG B",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "História"
+  },
+  {
+   "turma": "2º TDG B",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Sociologia"
+  },
+  {
+   "turma": "2º TDG B",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Geografia"
+  },
+  {
+   "turma": "2º TDG B",
+   "data": "2026-12-16",
+   "horario": "10h às 11h30",
+   "disciplina": "Matemática"
+  },
+  {
+   "turma": "2º TDG B",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Inglês"
+  },
+  {
+   "turma": "2º TDG B",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Educação Física"
+  },
+  {
+   "turma": "2º TDG B",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Física"
+  },
+  {
+   "turma": "2º TDG B",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Biologia"
+  },
+  {
+   "turma": "2º TDG B",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Mídias Digitais"
+  },
+  {
+   "turma": "2º TDG B",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Design de Superfície e Embalagem"
+  },
+  {
+   "turma": "2º TDG B",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Expressão Gráfica"
+  },
+  {
+   "turma": "2º TDG B",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Publicações Editoriais"
+  },
+  {
+   "turma": "2º TND",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Arte"
+  },
+  {
+   "turma": "2º TND",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Filosofia"
+  },
+  {
+   "turma": "2º TND",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Química"
+  },
+  {
+   "turma": "2º TND",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Português"
+  },
+  {
+   "turma": "2º TND",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "História"
+  },
+  {
+   "turma": "2º TND",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Sociologia"
+  },
+  {
+   "turma": "2º TND",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Geografia"
+  },
+  {
+   "turma": "2º TND",
+   "data": "2026-12-16",
+   "horario": "10h às 11h30",
+   "disciplina": "Matemática"
+  },
+  {
+   "turma": "2º TND",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Inglês"
+  },
+  {
+   "turma": "2º TND",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Educação Física"
+  },
+  {
+   "turma": "2º TND",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Física"
+  },
+  {
+   "turma": "2º TND",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Biologia"
+  },
+  {
+   "turma": "2º TND",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Avaliação e Educação Nutricional"
+  },
+  {
+   "turma": "2º TND",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Segurança do Trabalho"
+  },
+  {
+   "turma": "2º TND",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Bioquímica e Tecnologia dos Alimentos"
+  },
+  {
+   "turma": "2º TND",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Técnica Dietética"
+  },
+  {
+   "turma": "3º TDG A",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Arte"
+  },
+  {
+   "turma": "3º TDG A",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Filosofia"
+  },
+  {
+   "turma": "3º TDG A",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Química"
+  },
+  {
+   "turma": "3º TDG A",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Português"
+  },
+  {
+   "turma": "3º TDG A",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "História"
+  },
+  {
+   "turma": "3º TDG A",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Sociologia"
+  },
+  {
+   "turma": "3º TDG A",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Geografia"
+  },
+  {
+   "turma": "3º TDG A",
+   "data": "2026-12-16",
+   "horario": "10h às 11h30",
+   "disciplina": "Matemática"
+  },
+  {
+   "turma": "3º TDG A",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Inglês"
+  },
+  {
+   "turma": "3º TDG A",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Educação Física"
+  },
+  {
+   "turma": "3º TDG A",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Física"
+  },
+  {
+   "turma": "3º TDG A",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Biologia"
+  },
+  {
+   "turma": "3º TDG A",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Mídias Digitais"
+  },
+  {
+   "turma": "3º TDG A",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Técnicas Atualizadas em Design"
+  },
+  {
+   "turma": "3º TDG A",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Publicações Editoriais"
+  },
+  {
+   "turma": "3º TDG A",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Direção de Arte e Produção Gráfica"
+  },
+  {
+   "turma": "3º TDG A",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Identidade Visual e Sinalização"
+  },
+  {
+   "turma": "3º TDG A",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Design de Superfície e Embalagem"
+  },
+  {
+   "turma": "3º TDG B",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Arte"
+  },
+  {
+   "turma": "3º TDG B",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Filosofia"
+  },
+  {
+   "turma": "3º TDG B",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Química"
+  },
+  {
+   "turma": "3º TDG B",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Português"
+  },
+  {
+   "turma": "3º TDG B",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "História"
+  },
+  {
+   "turma": "3º TDG B",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Sociologia"
+  },
+  {
+   "turma": "3º TDG B",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Geografia"
+  },
+  {
+   "turma": "3º TDG B",
+   "data": "2026-12-16",
+   "horario": "10h às 11h30",
+   "disciplina": "Matemática"
+  },
+  {
+   "turma": "3º TDG B",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Inglês"
+  },
+  {
+   "turma": "3º TDG B",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Educação Física"
+  },
+  {
+   "turma": "3º TDG B",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Física"
+  },
+  {
+   "turma": "3º TDG B",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Biologia"
+  },
+  {
+   "turma": "3º TDG B",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Mídias Digitais"
+  },
+  {
+   "turma": "3º TDG B",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Técnicas Atualizadas em Design"
+  },
+  {
+   "turma": "3º TDG B",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Publicações Editoriais"
+  },
+  {
+   "turma": "3º TDG B",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Direção de Arte e Produção Gráfica"
+  },
+  {
+   "turma": "3º TDG B",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Identidade Visual e Sinalização"
+  },
+  {
+   "turma": "3º TDG B",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Design de Superfície e Embalagem"
+  },
+  {
+   "turma": "3º TND A",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Arte"
+  },
+  {
+   "turma": "3º TND A",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Filosofia"
+  },
+  {
+   "turma": "3º TND A",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Química"
+  },
+  {
+   "turma": "3º TND A",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Português"
+  },
+  {
+   "turma": "3º TND A",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "História"
+  },
+  {
+   "turma": "3º TND A",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Sociologia"
+  },
+  {
+   "turma": "3º TND A",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Geografia"
+  },
+  {
+   "turma": "3º TND A",
+   "data": "2026-12-16",
+   "horario": "10h às 11h30",
+   "disciplina": "Matemática"
+  },
+  {
+   "turma": "3º TND A",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Inglês"
+  },
+  {
+   "turma": "3º TND A",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Educação Física"
+  },
+  {
+   "turma": "3º TND A",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Física"
+  },
+  {
+   "turma": "3º TND A",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Biologia"
+  },
+  {
+   "turma": "3º TND A",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Administração de Unidades de Alimentação"
+  },
+  {
+   "turma": "3º TND A",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Dietoterapia e Fisiopatologia"
+  },
+  {
+   "turma": "3º TND A",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Bioquímica e Tecnologia dos Alimentos"
+  },
+  {
+   "turma": "3º TND A",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Avaliação e Educação Nutricional"
+  },
+  {
+   "turma": "3º TND A",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Técnica Dietética e Planejamento de Cardápio"
+  },
+  {
+   "turma": "3º TND A",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Nutrição Materno Infantil"
+  },
+  {
+   "turma": "3º TND B",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Arte"
+  },
+  {
+   "turma": "3º TND B",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Filosofia"
+  },
+  {
+   "turma": "3º TND B",
+   "data": "2026-12-15",
+   "horario": "8h às 9h30",
+   "disciplina": "Química"
+  },
+  {
+   "turma": "3º TND B",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Português"
+  },
+  {
+   "turma": "3º TND B",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "História"
+  },
+  {
+   "turma": "3º TND B",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Sociologia"
+  },
+  {
+   "turma": "3º TND B",
+   "data": "2026-12-16",
+   "horario": "8h às 9h30",
+   "disciplina": "Geografia"
+  },
+  {
+   "turma": "3º TND B",
+   "data": "2026-12-16",
+   "horario": "10h às 11h30",
+   "disciplina": "Matemática"
+  },
+  {
+   "turma": "3º TND B",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Inglês"
+  },
+  {
+   "turma": "3º TND B",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Educação Física"
+  },
+  {
+   "turma": "3º TND B",
+   "data": "2026-12-17",
+   "horario": "8h às 9h30",
+   "disciplina": "Física"
+  },
+  {
+   "turma": "3º TND B",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Biologia"
+  },
+  {
+   "turma": "3º TND B",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Administração de Unidades de Alimentação"
+  },
+  {
+   "turma": "3º TND B",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Dietoterapia e Fisiopatologia"
+  },
+  {
+   "turma": "3º TND B",
+   "data": "2026-12-15",
+   "horario": "10h às 11h30",
+   "disciplina": "Bioquímica e Tecnologia dos Alimentos"
+  },
+  {
+   "turma": "3º TND B",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Avaliação e Educação Nutricional"
+  },
+  {
+   "turma": "3º TND B",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Técnica Dietética e Planejamento de Cardápio"
+  },
+  {
+   "turma": "3º TND B",
+   "data": "2026-12-17",
+   "horario": "10h às 11h30",
+   "disciplina": "Nutrição Materno Infantil"
+  }
+ ]
+}
