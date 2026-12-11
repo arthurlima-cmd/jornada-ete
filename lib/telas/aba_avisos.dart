@@ -186,6 +186,8 @@ class CartaoAviso extends StatelessWidget {
                         style: OutlinedButton.styleFrom(
                           foregroundColor: _cor,
                           side: BorderSide(color: _cor),
+                          minimumSize: const Size(0, 40),
+                          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
                           visualDensity: VisualDensity.compact,
                         ),
                         onPressed: () => abrirLink(context, aviso.link),
