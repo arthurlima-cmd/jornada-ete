@@ -35,3 +35,5 @@ functions/node_modules/
 
 # Pasta temporária do Firebase Hosting
 site/
+site-curto/
+firebase-curto.json
