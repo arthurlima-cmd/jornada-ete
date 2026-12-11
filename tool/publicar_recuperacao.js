@@ -106,8 +106,11 @@ async function main() {
 
 main().catch((e) => {
   console.error('Erro:', e.message);
-  if (/credential|authenticat|permission/i.test(e.message)) {
-    console.error('Rode antes: gcloud auth application-default login   (e tente de novo)');
+  if (/credential|authenticat|permission|refresh_token|metadata/i.test(e.message)) {
+    console.error('Falta autorizar o acesso ao Firebase. Rode, com a conta dona do projeto:');
+    console.error('  gcloud auth application-default login');
+    console.error('  gcloud auth application-default set-quota-project ' + PROJETO);
+    console.error('e depois rode este comando de novo.');
   }
   process.exit(1);
 });
