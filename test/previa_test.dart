@@ -7,6 +7,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:intl/date_symbol_data_local.dart';
 import 'package:jornada_ete/constantes.dart';
 import 'package:jornada_ete/tema.dart';
 import 'package:jornada_ete/dados/modelos.dart';
@@ -79,6 +80,7 @@ Future<void> _salvar(WidgetTester tester, String nome) async {
 
 void main() {
   setUpAll(() async {
+    await initializeDateFormatting('pt_BR');
     if (!_pular) await _fontes();
   });
 
@@ -128,6 +130,7 @@ void main() {
       ),
     ));
     form.currentState!.validate();
+    await tester.pump();
     await _salvar(tester, '1_formulario_material');
 
     tester.view.physicalSize = const Size(412, 620) * 2.5;
