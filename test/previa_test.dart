@@ -1,4 +1,4 @@
-// Prévia em imagem do campo de seleção de turma (antes e depois da correção).
+// Prévia em imagem da categoria Material (formulário e cartão).
 // Só roda no APK de teste (PREVIA=1), onde as fontes Roboto estão disponíveis.
 import 'dart:io';
 import 'dart:ui' as ui;
@@ -9,6 +9,9 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:jornada_ete/constantes.dart';
 import 'package:jornada_ete/tema.dart';
+import 'package:jornada_ete/dados/modelos.dart';
+import 'package:jornada_ete/telas/aba_avisos.dart';
+import 'package:jornada_ete/telas/publicar_aviso.dart';
 import 'package:jornada_ete/widgets/comuns.dart';
 
 final _pular = Platform.environment['PREVIA'] != '1';
@@ -31,47 +34,28 @@ Future<void> _fontes() async {
   await icones.load();
 }
 
-/// Como o campo era antes da correção (rótulo descia por cima da dica).
-class _CampoAntigo extends StatelessWidget {
-  const _CampoAntigo();
-  @override
-  Widget build(BuildContext context) => InputDecorator(
-        decoration: const InputDecoration(
-          labelText: 'Turma',
-          prefixIcon: Icon(Icons.groups_outlined),
-          contentPadding: EdgeInsets.symmetric(horizontal: 12, vertical: 4),
-        ),
-        isEmpty: true,
-        child: DropdownButtonHideUnderline(
-          child: DropdownButton<String>(
-            value: null,
-            isExpanded: true,
-            hint: const Text('Selecione'),
-            items: [for (final o in turmasPadrao) DropdownMenuItem(value: o, child: Text(o))],
-            onChanged: (_) {},
-          ),
-        ),
-      );
-}
-
-Widget _tela(String titulo, Widget campo) => RepaintBoundary(
+Widget _tela(String titulo, Widget conteudo) => RepaintBoundary(
       key: _chave,
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
         theme: temaJornada().copyWith(
           textTheme: temaJornada().textTheme.apply(fontFamily: 'Roboto'),
+          outlinedButtonTheme: OutlinedButtonThemeData(
+            style: OutlinedButton.styleFrom(
+              textStyle: const TextStyle(fontFamily: 'Roboto', fontWeight: FontWeight.w600),
+            ),
+          ),
         ),
         home: Scaffold(
           body: SafeArea(
-            child: Padding(
+            child: SingleChildScrollView(
               padding: const EdgeInsets.all(16),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  Text(titulo,
-                      style: _roboto.copyWith(fontSize: 18, fontWeight: FontWeight.w700)),
-                  const SizedBox(height: 16),
-                  campo,
+                  Text(titulo, style: _roboto.copyWith(fontSize: 20, fontWeight: FontWeight.w700)),
+                  const SizedBox(height: 14),
+                  conteudo,
                 ],
               ),
             ),
@@ -98,37 +82,93 @@ void main() {
     if (!_pular) await _fontes();
   });
 
-  testWidgets('prévia do campo de turma', (tester) async {
-    tester.view.physicalSize = const Size(412, 300) * 2.5;
+  testWidgets('prévia da categoria Material', (tester) async {
+    tester.view.physicalSize = const Size(412, 900) * 2.5;
     tester.view.devicePixelRatio = 2.5;
     addTearDown(tester.view.reset);
 
-    await tester.pumpWidget(_tela('Antes', const _CampoAntigo()));
-    await _salvar(tester, '1_antes');
+    final form = GlobalKey<FormState>();
+    final titulo = TextEditingController(text: 'Material da aula 5');
+    final mensagem = TextEditingController(text: 'Apostila da aula 5 e lista de exercícios.');
+    final linkOk = TextEditingController(text: 'https://drive.google.com/drive/folders/1AbCdEf');
+    final linkRuim = TextEditingController(text: 'drive.google.com/aula5');
+    await tester.pumpWidget(_tela(
+      'Publicar aviso',
+      Form(
+        key: form,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            SeletorDia(valor: 'Material', dias: tiposDeAviso, onChanged: (_) {}),
+            const SizedBox(height: 12),
+            CampoSelecao(
+              rotulo: 'Para quem',
+              valor: '2º TDG A',
+              opcoes: [todasAsTurmas, ...turmasPadrao],
+              icone: Icons.groups_outlined,
+              dica: 'Selecione a turma',
+              onChanged: (_) {},
+            ),
+            const SizedBox(height: 12),
+            TextFormField(controller: titulo, decoration: const InputDecoration(labelText: 'Título')),
+            const SizedBox(height: 12),
+            TextFormField(
+                controller: mensagem,
+                minLines: 2,
+                maxLines: 3,
+                decoration: const InputDecoration(labelText: 'Mensagem')),
+            const SizedBox(height: 12),
+            CampoLink(controller: linkOk),
+            const SizedBox(height: 16),
+            Text('Link inválido (o app avisa):', style: _roboto.copyWith(fontSize: 13)),
+            const SizedBox(height: 8),
+            CampoLink(controller: linkRuim),
+          ],
+        ),
+      ),
+    ));
+    form.currentState!.validate();
+    await _salvar(tester, '1_formulario_material');
 
-    String? escolhida;
-    Widget novo() => StatefulBuilder(
-          builder: (context, set) => CampoSelecao(
-            rotulo: 'Turma',
-            valor: escolhida,
-            opcoes: turmasPadrao,
-            icone: Icons.groups_outlined,
-            dica: 'Selecione a turma',
-            onChanged: (v) => set(() => escolhida = v),
+    tester.view.physicalSize = const Size(412, 620) * 2.5;
+    final agora = DateTime.now();
+    await tester.pumpWidget(_tela(
+      'Avisos e eventos',
+      Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          SeletorDia(valor: 'Material', dias: const ['Todos', ...tiposDeAviso], onChanged: (_) {}),
+          const SizedBox(height: 12),
+          CartaoAviso(
+            aviso: Aviso(
+              id: 'm1',
+              titulo: 'Material da aula 5',
+              mensagem: 'Apostila da aula 5 e lista de exercícios.',
+              tipo: 'Material',
+              turma: '2º TDG A',
+              data: DateTime(agora.year, agora.month, agora.day).add(const Duration(days: 3)),
+              criadoEm: agora,
+              autor: null,
+              autorNome: 'Arthur Lima',
+              link: 'https://drive.google.com/drive/folders/1AbCdEf',
+            ),
           ),
-        );
-    await tester.pumpWidget(_tela('Depois (vazio)', novo()));
-    await _salvar(tester, '2_depois_vazio');
-
-    escolhida = turmasPadrao[3];
-    await tester.pumpWidget(_tela('Depois (turma escolhida)', novo()));
-    await _salvar(tester, '3_depois_escolhida');
-
-    tester.view.physicalSize = const Size(412, 700) * 2.5;
-    escolhida = null;
-    await tester.pumpWidget(_tela('Depois (lista aberta)', novo()));
-    await tester.tap(find.text('Selecione a turma'));
-    await tester.pump(const Duration(milliseconds: 600));
-    await _salvar(tester, '4_depois_lista');
+          CartaoAviso(
+            aviso: Aviso(
+              id: 'a1',
+              titulo: 'Reunião de pais',
+              mensagem: 'Sexta-feira, às 19h, no auditório.',
+              tipo: 'Aviso',
+              turma: todasAsTurmas,
+              data: null,
+              criadoEm: agora.subtract(const Duration(hours: 3)),
+              autor: null,
+              autorNome: 'Gestão ETE',
+            ),
+          ),
+        ],
+      ),
+    ));
+    await _salvar(tester, '2_cartao_material');
   }, skip: _pular);
 }

@@ -341,6 +341,7 @@ class Repo {
     required String tipo,
     required String turma,
     DateTime? data,
+    String link = '',
   }) {
     return _col('avisos').add({
       'titulo': titulo,
@@ -351,6 +352,7 @@ class Repo {
       'autor': autor.ref,
       'autor_nome': autor.nome,
       'criado_em': FieldValue.serverTimestamp(),
+      if (link.isNotEmpty) 'link': link,
     });
   }
 

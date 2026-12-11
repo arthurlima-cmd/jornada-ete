@@ -20,6 +20,7 @@ class _PublicarAvisoTelaState extends State<PublicarAvisoTela> {
   final _form = GlobalKey<FormState>();
   final _titulo = TextEditingController();
   final _mensagem = TextEditingController();
+  final _link = TextEditingController();
   String _tipo = tiposDeAviso.first;
   String? _turma = todasAsTurmas;
   DateTime? _data;
@@ -29,8 +30,11 @@ class _PublicarAvisoTelaState extends State<PublicarAvisoTela> {
   void dispose() {
     _titulo.dispose();
     _mensagem.dispose();
+    _link.dispose();
     super.dispose();
   }
+
+  bool get _ehMaterial => _tipo == 'Material';
 
   Future<void> _escolherData() async {
     final hoje = DateUtils.dateOnly(DateTime.now());
@@ -54,6 +58,7 @@ class _PublicarAvisoTelaState extends State<PublicarAvisoTela> {
         tipo: _tipo,
         turma: _turma ?? todasAsTurmas,
         data: _data,
+        link: _ehMaterial ? _link.text.trim() : '',
       );
       if (!mounted) return;
       mostrarAviso(context, 'Publicado!');
@@ -107,13 +112,19 @@ class _PublicarAvisoTelaState extends State<PublicarAvisoTela> {
                 validator: (v) =>
                     (v ?? '').trim().isEmpty ? 'Escreva a mensagem.' : null,
               ),
+              if (_ehMaterial) ...[
+                const SizedBox(height: 12),
+                CampoLink(controller: _link),
+              ],
               const SizedBox(height: 12),
               InkWell(
                 onTap: _escolherData,
                 borderRadius: BorderRadius.circular(12),
                 child: InputDecorator(
                   decoration: InputDecoration(
-                    labelText: 'Data do evento/atividade (opcional)',
+                    labelText: _ehMaterial
+                        ? 'Data da aula ou da entrega (opcional)'
+                        : 'Data do evento/atividade (opcional)',
                     prefixIcon: const Icon(Icons.event_outlined),
                     suffixIcon: _data == null
                         ? null
@@ -140,4 +151,42 @@ class _PublicarAvisoTelaState extends State<PublicarAvisoTela> {
       ),
     );
   }
+}
+
+/// Aceita só endereços completos começando com https:// (ex.: Google Drive).
+/// Campo vazio é aceito, porque o link é opcional.
+String? validarLink(String? v) {
+  final t = (v ?? '').trim();
+  if (t.isEmpty) return null;
+  if (t.contains(' ')) return 'O endereço não pode ter espaços.';
+  final u = Uri.tryParse(t);
+  if (!t.toLowerCase().startsWith('https://') ||
+      u == null ||
+      !u.hasAuthority ||
+      !u.host.contains('.')) {
+    return 'Cole um endereço completo, começando com https://';
+  }
+  return null;
+}
+
+/// Campo "Link do material" da categoria Material.
+class CampoLink extends StatelessWidget {
+  final TextEditingController controller;
+  const CampoLink({super.key, required this.controller});
+
+  @override
+  Widget build(BuildContext context) => TextFormField(
+        controller: controller,
+        keyboardType: TextInputType.url,
+        autocorrect: false,
+        autovalidateMode: AutovalidateMode.onUserInteraction,
+        decoration: const InputDecoration(
+          labelText: 'Link do material (opcional)',
+          hintText: 'https://drive.google.com/...',
+          prefixIcon: Icon(Icons.link),
+          helperText: 'No Google Drive, compartilhe como "Qualquer pessoa com o link".',
+          helperMaxLines: 2,
+        ),
+        validator: validarLink,
+      );
 }

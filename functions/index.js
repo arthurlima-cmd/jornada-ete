@@ -16,7 +16,7 @@ const admin = require("firebase-admin");
 admin.initializeApp();
 
 const TODAS = "Todas as turmas";
-const EMOJI = { Aviso: "📢", Evento: "📅", Atividade: "📝" };
+const EMOJI = { Aviso: "📢", Evento: "📅", Atividade: "📝", Material: "📚" };
 
 // Igual ao slug() do app (lib/constantes.dart).
 const slug = (texto) => String(texto || "").replace(/[^A-Za-z0-9]/g, "");

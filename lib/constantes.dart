@@ -132,7 +132,7 @@ const List<String> tiposDeProva = [
   'Recuperação',
 ];
 
-const List<String> tiposDeAviso = ['Aviso', 'Evento', 'Atividade'];
+const List<String> tiposDeAviso = ['Aviso', 'Evento', 'Atividade', 'Material'];
 
 /// Categorias da Agenda (definem o ícone e as cores do cartão).
 const Map<String, String> categoriasAgenda = {

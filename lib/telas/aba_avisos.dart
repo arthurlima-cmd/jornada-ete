@@ -90,6 +90,9 @@ class _AbaAvisosState extends State<AbaAvisos> {
   }
 }
 
+/// Cor da categoria Material (roxo, diferente das outras categorias).
+const corMaterial = Color(0xFF6A3FB5);
+
 class CartaoAviso extends StatelessWidget {
   final Aviso aviso;
   final VoidCallback? onExcluir;
@@ -101,6 +104,8 @@ class CartaoAviso extends StatelessWidget {
         return Cores.verde;
       case 'Atividade':
         return Cores.azulMedio;
+      case 'Material':
+        return corMaterial;
       default:
         return Cores.vermelho;
     }
@@ -112,6 +117,8 @@ class CartaoAviso extends StatelessWidget {
         return Icons.event;
       case 'Atividade':
         return Icons.task_alt;
+      case 'Material':
+        return Icons.menu_book;
       default:
         return Icons.campaign;
     }
@@ -135,7 +142,7 @@ class CartaoAviso extends StatelessWidget {
               Expanded(
                 child: Padding(
                   padding: const EdgeInsets.fromLTRB(12, 12, 6, 12),
-                  child: _conteudo(),
+                  child: _conteudo(context),
                 ),
               ),
             ],
@@ -145,7 +152,7 @@ class CartaoAviso extends StatelessWidget {
     );
   }
 
-  Widget _conteudo() {
+  Widget _conteudo(BuildContext context) {
     final fmt = DateFormat("d 'de' MMM 'às' HH:mm", 'pt_BR');
     final fmtData = DateFormat("EEEE, d 'de' MMMM", 'pt_BR');
     return Row(
@@ -171,6 +178,24 @@ class CartaoAviso extends StatelessWidget {
                     Padding(
                       padding: const EdgeInsets.only(top: 6),
                       child: Text(aviso.mensagem),
+                    ),
+                  if (aviso.link.isNotEmpty)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 10),
+                      child: OutlinedButton.icon(
+                        style: OutlinedButton.styleFrom(
+                          foregroundColor: _cor,
+                          side: BorderSide(color: _cor),
+                          visualDensity: VisualDensity.compact,
+                        ),
+                        onPressed: () => abrirLink(context, aviso.link),
+                        icon: Icon(
+                          aviso.link.contains('drive.google.com') || aviso.link.contains('docs.google.com')
+                              ? Icons.folder_open
+                              : Icons.open_in_new,
+                        ),
+                        label: Text(aviso.tipo == 'Material' ? 'Abrir material' : 'Abrir link'),
+                      ),
                     ),
                   const SizedBox(height: 8),
                   Text(

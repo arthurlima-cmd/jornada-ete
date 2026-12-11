@@ -154,6 +154,9 @@ class Aviso {
   final DocumentReference? autor;
   final String autorNome;
 
+  /// Endereço de um material (ex.: Google Drive). Vazio quando não há link.
+  final String link;
+
   const Aviso({
     required this.id,
     required this.titulo,
@@ -164,6 +167,7 @@ class Aviso {
     required this.criadoEm,
     required this.autor,
     required this.autorNome,
+    this.link = '',
   });
 
   factory Aviso.doDoc(DocumentSnapshot<Map<String, dynamic>> d) {
@@ -178,6 +182,7 @@ class Aviso {
       criadoEm: _data(m['criado_em']),
       autor: _ref(m['autor']),
       autorNome: _txt(m['autor_nome']),
+      link: _txt(m['link']),
     );
   }
 
