@@ -37,3 +37,7 @@ functions/node_modules/
 site/
 site-curto/
 firebase-curto.json
+
+# endereço curto (gerado pelo tool/criar_link_curto.sh)
+site-curto/
+firebase-curto.json
