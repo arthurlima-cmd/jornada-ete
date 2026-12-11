@@ -15,7 +15,7 @@ mkdir -p site/jornada-ete
 cp -r docs/app site/jornada-ete/app      # app (compilado para /jornada-ete/app/)
 cp docs/*.html docs/*.css site/          # política de privacidade e exclusão de conta
 
-npx -y firebase-tools@latest deploy --only hosting --project compettec-ui6cbh
+npx -y firebase-tools@latest deploy --only hosting:padrao --project compettec-ui6cbh
 
 echo
 echo "Pronto! App:         https://compettec-ui6cbh.web.app/jornada-ete/app/"

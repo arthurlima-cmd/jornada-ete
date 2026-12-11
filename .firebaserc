@@ -1,5 +1,17 @@
 {
   "projects": {
     "default": "compettec-ui6cbh"
+  },
+  "targets": {
+    "compettec-ui6cbh": {
+      "hosting": {
+        "padrao": [
+          "compettec-ui6cbh"
+        ],
+        "jornada": [
+          "jornada-eteadc"
+        ]
+      }
+    }
   }
 }

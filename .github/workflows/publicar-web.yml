@@ -1,7 +1,9 @@
 name: Publicar versão web
 
-# Gera o Jornada ETEADC para navegador (Flutter Web) e grava em docs/app/,
-# que o GitHub Pages publica em https://arthurlima-cmd.github.io/jornada-ete/app/
+# Gera o Jornada ETEADC para navegador (Flutter Web) e publica em dois endereços:
+#   - GitHub Pages:  https://arthurlima-cmd.github.io/jornada-ete/app/  (grava em docs/app/)
+#   - Firebase:      https://jornada-eteadc.web.app  (só quando o segredo
+#                    FIREBASE_SERVICE_ACCOUNT existir no repositório)
 # Roda a cada alteração no código e também manualmente (Actions -> Run workflow).
 on:
   push:
@@ -20,7 +22,9 @@ concurrency:
 jobs:
   web:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
+    env:
+      CHAVE_FIREBASE: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_COMPETTEC_UI6CBH || secrets.FIREBASE_SERVICE_ACCOUNT }}
     steps:
       - name: Baixar o código
         uses: actions/checkout@v4
@@ -68,3 +72,30 @@ jobs:
           git commit -m "Versão web atualizada (${GITHUB_SHA::7})"
           git pull --rebase --autostash origin main
           git push origin HEAD:main
+
+      # ---------- Segundo endereço: https://jornada-eteadc.web.app ----------
+      - name: Compilar para jornada-eteadc.web.app (endereço na raiz)
+        if: env.CHAVE_FIREBASE != ''
+        run: |
+          flutter build web --release --base-href /
+          python3 tool/pos_build_web.py build/web
+          rm -rf build/web-raiz
+          cp -r build/web build/web-raiz
+          # páginas de privacidade e de exclusão de conta (o index.html é o do app)
+          for f in docs/*.html docs/*.css; do
+            [ "$(basename "$f")" = "index.html" ] || cp "$f" build/web-raiz/
+          done
+
+      - name: Publicar em jornada-eteadc.web.app
+        if: env.CHAVE_FIREBASE != ''
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ env.CHAVE_FIREBASE }}
+          projectId: compettec-ui6cbh
+          target: jornada
+          channelId: live
+
+      - name: Aviso (segundo endereço ainda não configurado)
+        if: env.CHAVE_FIREBASE == ''
+        run: echo "jornada-eteadc.web.app não publicado. Falta o segredo FIREBASE_SERVICE_ACCOUNT no repositório."

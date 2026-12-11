@@ -17,6 +17,23 @@ Cada envio para a branch `main` gera um APK automaticamente (GitHub Actions):
 
 Também é possível gerar manualmente: aba **Actions → Gerar APK → Run workflow**.
 
+## Versão para navegador: dois endereços
+
+- **GitHub Pages:** https://arthurlima-cmd.github.io/jornada-ete/app/ (publicado sempre)
+- **Firebase:** https://jornada-eteadc.web.app (publicado quando o segredo abaixo existir)
+
+Configuração do endereço do Firebase (uma vez só):
+
+1. No [Cloud Shell](https://shell.cloud.google.com), criar o site:
+   `npx -y firebase-tools@latest login --no-localhost` e depois
+   `npx -y firebase-tools@latest hosting:sites:create jornada-eteadc --project compettec-ui6cbh`
+2. Firebase → Authentication → Configurações → Domínios autorizados → adicionar `jornada-eteadc.web.app`.
+3. Google Cloud → IAM → Contas de serviço → criar uma conta com os papéis **Administrador do Firebase Hosting**
+   e **Leitor de chaves de API** → Chaves → Adicionar chave (JSON).
+4. GitHub → Settings → Secrets and variables → Actions → novo segredo `FIREBASE_SERVICE_ACCOUNT`
+   com o conteúdo do JSON.
+5. Actions → "Publicar versão web" → Run workflow.
+
 ## Primeira configuração (uma vez só)
 
 1. **Regras do Firestore.** Abra o console do Firebase (projeto `compettec-ui6cbh`)
