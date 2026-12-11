@@ -19,15 +19,13 @@ cd "$(dirname "$0")/.."
 # 0) Login (só pede na primeira vez)
 $FIREBASE projects:list >/dev/null 2>&1 || $FIREBASE login --no-localhost
 
-# 1) Cria o site (se já existir, segue em frente)
-if $FIREBASE hosting:sites:create "$SITE" --project "$PROJETO" 2>/tmp/site.log; then
-  echo "Site $SITE criado."
-elif grep -qi "already exists" /tmp/site.log; then
-  echo "Site $SITE já existe; vou só atualizar."
+# 1) Cria o site só se ele ainda não existir (sem perguntas no terminal)
+if $FIREBASE hosting:sites:get "$SITE" --project "$PROJETO" >/dev/null 2>&1; then
+  echo "Site $SITE já existe no projeto; vou só publicar."
 else
-  cat /tmp/site.log
-  echo "Não foi possível criar o site. Se o nome estiver em uso por outro projeto, escolha outro nome."
-  exit 1
+  $FIREBASE hosting:sites:create "$SITE" --project "$PROJETO" --non-interactive \
+    || { echo "Não foi possível criar o site $SITE (o nome pode estar em uso por outro projeto)."; exit 1; }
+  echo "Site $SITE criado."
 fi
 
 # 2) Prepara a pasta: o app já compilado (docs/app), servido na raiz do endereço
